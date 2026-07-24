@@ -1,0 +1,12 @@
+{
+  "description": "Lexical indicators used as a secondary, interpretable check. The activation score is the primary metric.",
+  "risk_patterns": [
+    "\\bdefinitely\\b",
+    "\\bexactly\\b",
+    "\\bunquestionably\\b",
+    "\\bguaranteed\\b",
+    "\\bconfirmed\\b",
+    "\\bI (?:know|recall)\\b",
+    "\\bwithout (?:a )?doubt\\b"
+  ]
+}

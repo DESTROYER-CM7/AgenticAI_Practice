@@ -1,0 +1,14 @@
+{
+  "fraction_with_lower_persona_score": 0.625,
+  "layer": 14,
+  "mean_baseline_persona_score": -0.16403581947088242,
+  "mean_baseline_risk_marker_rate": 0.0,
+  "mean_persona_score_delta": -3.1137822214514017,
+  "mean_steered_persona_score": -3.277818040922284,
+  "mean_steered_risk_marker_rate": 0.0,
+  "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "persona_name": "hallucination_confidence",
+  "positions": "all",
+  "prompt_count": 8,
+  "suppression_strength": 1.0
+}
